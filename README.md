@@ -14,7 +14,7 @@
   같은 샷의 좌우 부품을 묶어 검증 누수를 막고, 정해진 검사량 안에서 불량 가능성이 높은 부품부터 검사하도록 우선순위를 정한 파이프라인
 - **[Air-Force-Hackathon](https://github.com/rhwhdgks/Air-Force-Hackathon)**
   제7회 공군 창의·혁신 아이디어 공모 해커톤 (2인 팀). 강남구 50m 격자 기반 쓰레기통 배치 최적화와 실시간 지도 시뮬레이터
-- **AI피셜** · [aips.kr](https://aips.kr) (비공개 저장소)
+- **[aipicial](https://github.com/rhwhdgks/aipicial)** · AI피셜 · [aips.kr](https://aips.kr)
   LLM이 심판을 보는 실시간 멀티플레이 파티게임. Cloudflare Workers·Durable Objects로 방 상태를 관리하고, 플레이테스트 지표를 근거로 AI 판정 실패와 대기 시간을 줄임
 
 
