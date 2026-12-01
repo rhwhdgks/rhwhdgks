@@ -17,7 +17,6 @@
 - **AI피셜** · [aips.kr](https://aips.kr) (비공개 저장소)
   LLM이 심판을 보는 실시간 멀티플레이 파티게임. Cloudflare Workers·Durable Objects로 방 상태를 관리하고, 플레이테스트 지표를 근거로 AI 판정 실패와 대기 시간을 줄임
 
-그 외: [rhwhdgks.github.io](https://github.com/rhwhdgks/rhwhdgks.github.io) — IT·금융 신입·인턴 공고를 자동 수집하는 정적 사이트
 
 ## 기술
 
